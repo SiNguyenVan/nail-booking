@@ -1,0 +1,45 @@
+export const galleryCategories = [
+  { id: 'all', label: 'Wszystkie' },
+  { id: 'minimal', label: 'Quiet Luxury' },
+  { id: 'art', label: 'Nail Art & Chrome' },
+  { id: 'bridal', label: 'Ślubne & VIP' },
+]
+
+export const galleryData = [
+  {
+    id: 'look-glazed-french',
+    title: 'Perłowy Micro-French',
+    category: 'minimal',
+    serviceId: 'mani-french-babyboomer',
+    priceEstimate: '185 zł',
+    duration: '75 min',
+    tags: ['Glazed Donut', 'Migdał', 'HEMA-Free'],
+    image: '/images/nail-art-french.jpg',
+    aspect: 'tall',
+    description: 'Mleczna baza z ultracienką końcówką french i wykończeniem perłową taflą.',
+  },
+  {
+    id: 'look-velvet-chrome',
+    title: 'Rose-Gold Velvet Cat-Eye',
+    category: 'art',
+    serviceId: 'nail-art-cat-eye',
+    priceEstimate: '220 zł',
+    duration: '90 min',
+    tags: ['Cat-Eye', 'Mikro-perły', 'Trend'],
+    image: '/images/nail-art-chrome.jpg',
+    aspect: 'square',
+    description: 'Wielowymiarowy blask magnetycznego pyłku w odcieniu szampańskiego różu.',
+  },
+  {
+    id: 'look-lounge-spa',
+    title: 'Ordeno Nail — ul. Mokotowska',
+    category: 'bridal',
+    serviceId: 'pakiet-slubny-vip',
+    priceEstimate: '420 zł',
+    duration: '150 min',
+    tags: ['Salon VIP', 'Prosecco', 'Ślub'],
+    image: '/images/hero-lounge.jpg',
+    aspect: 'wide',
+    description: 'Kameralna przestrzeń zaprojektowana z myślą o relaksie i celebracji wyjątkowych chwil.',
+  },
+]
